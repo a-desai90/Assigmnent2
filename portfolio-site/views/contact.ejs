@@ -1,0 +1,37 @@
+<%- include('partials/header') %>
+<%- include('partials/nav') %>
+
+<div class="container mt-4">
+  <h1>Contact Me</h1>
+  <p class="mb-3">Use the form below to send me an email directly.</p>
+
+  <form
+    action="mailto:ahmed.desai@ontariotechu.net?subject=Feedback on website"
+    method="post"
+    enctype="text/plain"
+  >
+    <div class="mb-3">
+      <label class="form-label">First Name</label>
+      <input type="text" name="First Name" class="form-control" placeholder="Enter your first name" required />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Last Name</label>
+      <input type="text" name="Last Name" class="form-control" placeholder="Enter your last name" required />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" name="Email" class="form-control" placeholder="Enter your email address" required />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Message</label>
+      <textarea name="Comments" rows="4" class="form-control" placeholder="Write your message here..." required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">submit</button>
+  </form>
+</div>
+
+<%- include('partials/footer') %>
